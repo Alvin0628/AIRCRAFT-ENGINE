@@ -1,4 +1,4 @@
-# Aircraft Engine Remaining Useful Life Prediction — Vanilla RNN vs. LSTM
+# Aircraft Engine Remaining Useful Life Prediction — Vanilla RNN vs LSTM
 
 Comparative sequence regression using NASA C-MAPSS FD001, implemented in PyTorch.
 
